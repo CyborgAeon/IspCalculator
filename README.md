@@ -1,0 +1,2 @@
+# IspCalculator
+Just calculates ISP
